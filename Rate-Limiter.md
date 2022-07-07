@@ -9,3 +9,5 @@
 ## High-level Design
 > The high-level design uses a basic **client** and **server** model for communication. It does not describe rate limiting rules, how rejected requests are handled or how to distribute the rate limiter across a network.
 
+![High level design for Rate Limiter](https://github.com/mpolizzotti/system-design/blob/main/rate-limiter/rate.limiter.high.level.png)
+
