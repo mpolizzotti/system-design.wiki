@@ -25,7 +25,12 @@
 - A NoSql document store is chosen as it is easy to scale and rating limiting rules can be represented as documents.
 - Use **Database Replication** to insure better performance, reliability and high availability.
 
+### Cached Rules
+- A cache tier is put into place to support better system performance, reduce database workloads and provide the ability to scale the cache tier independently.
+- A cache tier is added as rate limiting rules are more frequently read then modified.
+
 ## Questions
 1. System design books and online courses wrap some software components such as the **Rate Limiter Middleware** servers and the **Api Servers** in a dashed or dotted box. Does this represent auto-scaling? If not, what does it represent?
+1. What are the best approaches for keeping data stores and caches in sync? How is this done across regions?
 
 
