@@ -34,8 +34,12 @@
 ### Redis Cache
 - A Redis cache (shared data store) tier is put into place to store shared state (i.e., counter, timestamp).
 - Use **Replication** to insure better performance, reliability and high availability.
+- ❓ What are the best approaches to solving race conditions that can happen when updating your redis cache in a distributed system? Check out the following:
+    - [Scaling your API with rate limiters](https://stripe.com/blog/rate-limiters)
+    - [Scaling your API with rate limiters (Code Samples)](https://gist.github.com/ptarjan/e38f45f2dfe601419ca3af937fff574d)
+    - [Better Rate Limiting with Redis Sorted Sets](https://engineering.classdojo.com/blog/2015/02/06/rolling-rate-limiter/)
 
-## Questions
-1. System design books and online courses wrap some software components such as the **Rate Limiter Middleware** servers and the **Api Servers** in a dashed or dotted box. Does this represent auto-scaling? If not, what does it represent?
-1. What are the best approaches for keeping data stores and caches in sync in a distributed system? How is this done across regions?
-1. When to use sharding vs replication?
+## General Questions
+1. ❓ System design books and online courses wrap some software components such as the **Rate Limiter Middleware** servers and the **Api Servers** in a dashed or dotted box. Does this represent auto-scaling? If not, what does it represent?
+1. ❓ What are the best approaches for keeping data stores and caches in sync in a distributed system? How is this done across regions?
+1. ❓ When to use sharding vs replication?
