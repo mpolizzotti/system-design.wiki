@@ -17,6 +17,7 @@
 
 ### Rate Limiter Middleware
 - Use **multiple Rate Limiter Servers** to support millions of users.
+- Use **token bucket** algorithm since it is memory efficient and allows a burst of traffic for short periods.
 - Use a **Stateless Architecture**. API request can be sent to any Rate Limiter Server, which fetches state from a shared data store (Redis)
 
 ### NoSql Rules Database
