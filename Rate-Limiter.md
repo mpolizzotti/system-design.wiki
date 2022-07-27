@@ -30,6 +30,7 @@
 - A cache tier is put into place to support better system performance, reduce database workloads and provide the ability to scale the cache tier independently.
 - A cache tier is added as rate limiting rules are more frequently read then modified.
 - Data is generated and copied to other servers with **Cache Replication** so it can grow in size and in transactional capacity.
+- ❓ What strategies are used to keep caches in sync?
 
 ### Redis Cache
 - A Redis cache (shared data store) tier is put into place to store shared state (i.e., counter, timestamp).
